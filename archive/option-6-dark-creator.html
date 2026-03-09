@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SketchUp Free - Option 6: Dark Creator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coral: '#F04E52',
+            navy: '#0A4D8C',
+            dark: '#0D0D0D',
+            'dark-card': '#161616',
+            'dark-border': '#2A2A2A',
+          },
+          fontFamily: { sans: ['Space Grotesk', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <style>
+    .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    @media (max-width: 991px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 478px) { .card-grid { grid-template-columns: 1fr; } }
+    .glow-hover:hover { box-shadow: 0 0 30px rgba(240, 78, 82, 0.15); }
+  </style>
+</head>
+<body class="bg-dark font-sans text-white">
+  <!-- Audience: 3D Artists, Game Developers, Creative Professionals working late -->
+  <!-- Style: Dark mode, high contrast, modern, professional creative -->
+
+  <!-- Header -->
+  <header class="bg-dark border-b border-dark-border">
+    <div class="max-w-[1100px] mx-auto px-3 py-4 flex items-center justify-between">
+      <a href="#">
+        <img src="https://sketchupfree.com/wp-content/uploads/sketchup-free.webp" alt="SketchUp Free" class="w-[250px] brightness-0 invert">
+      </a>
+      <div class="flex items-center gap-6">
+        <nav class="hidden md:flex items-center gap-6">
+          <a href="#" class="text-coral font-medium hover:text-white transition-colors cursor-pointer">Login / Register</a>
+          <a href="#" class="text-gray-400 font-medium hover:text-white transition-colors cursor-pointer">About Us</a>
+          <a href="#" class="text-gray-400 font-medium hover:text-white transition-colors cursor-pointer">SketchUp Online</a>
+          <a href="#" class="text-gray-400 font-medium hover:text-white transition-colors cursor-pointer">SketchUp Scenes</a>
+        </nav>
+        <button class="p-2 text-gray-500 hover:text-coral transition-colors cursor-pointer" aria-label="Search">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-[1100px] mx-auto px-3 py-8">
+    <div class="card-grid">
+      <!-- Card -->
+      <article class="bg-dark-card border border-dark-border rounded-lg overflow-hidden hover:border-coral/50 transition-colors cursor-pointer glow-hover">
+        <div class="aspect-[4/3] bg-gradient-to-br from-coral/10 to-dark-card relative">
+          <div class="absolute top-3 left-3 bg-coral text-white text-[10px] font-semibold px-2.5 py-1 rounded uppercase tracking-wider">New</div>
+        </div>
+        <div class="p-4 border-t border-dark-border">
+          <a href="#" class="text-white font-medium hover:text-coral transition-colors line-clamp-2">Living Room Modern – 40 Sets SketchUp Model Modern Style</a>
+          <div class="mt-2 text-xs text-gray-500">40 models</div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-dark-card border border-dark-border rounded-lg overflow-hidden hover:border-coral/50 transition-colors cursor-pointer glow-hover">
+        <div class="aspect-[4/3] bg-gradient-to-br from-navy/20 to-dark-card relative">
+          <div class="absolute top-3 left-3 bg-navy text-white text-[10px] font-semibold px-2.5 py-1 rounded uppercase tracking-wider">Popular</div>
+        </div>
+        <div class="p-4 border-t border-dark-border">
+          <a href="#" class="text-white font-medium hover:text-coral transition-colors line-clamp-2">Kitchen Interior Design Collection</a>
+          <div class="mt-2 text-xs text-gray-500">25 models</div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-dark-card border border-dark-border rounded-lg overflow-hidden hover:border-coral/50 transition-colors cursor-pointer glow-hover">
+        <div class="aspect-[4/3] bg-gradient-to-br from-coral/10 to-dark-card relative"></div>
+        <div class="p-4 border-t border-dark-border">
+          <a href="#" class="text-white font-medium hover:text-coral transition-colors line-clamp-2">Bedroom Scandinavian Style Models</a>
+          <div class="mt-2 text-xs text-gray-500">18 models</div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-dark-card border border-dark-border rounded-lg overflow-hidden hover:border-coral/50 transition-colors cursor-pointer glow-hover">
+        <div class="aspect-[4/3] bg-gradient-to-br from-navy/20 to-dark-card relative"></div>
+        <div class="p-4 border-t border-dark-border">
+          <a href="#" class="text-white font-medium hover:text-coral transition-colors line-clamp-2">Office Workspace Modern Design</a>
+          <div class="mt-2 text-xs text-gray-500">32 models</div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-dark-card border border-dark-border rounded-lg overflow-hidden hover:border-coral/50 transition-colors cursor-pointer glow-hover">
+        <div class="aspect-[4/3] bg-gradient-to-br from-coral/10 to-dark-card relative"></div>
+        <div class="p-4 border-t border-dark-border">
+          <a href="#" class="text-white font-medium hover:text-coral transition-colors line-clamp-2">Villa Exterior Architecture Set</a>
+          <div class="mt-2 text-xs text-gray-500">15 models</div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-dark-card border border-dark-border rounded-lg overflow-hidden hover:border-coral/50 transition-colors cursor-pointer glow-hover">
+        <div class="aspect-[4/3] bg-gradient-to-br from-navy/20 to-dark-card relative"></div>
+        <div class="p-4 border-t border-dark-border">
+          <a href="#" class="text-white font-medium hover:text-coral transition-colors line-clamp-2">Industrial Loft Interior Collection</a>
+          <div class="mt-2 text-xs text-gray-500">22 models</div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Pagination -->
+    <nav class="flex items-center justify-center gap-2 mt-10">
+      <a href="#" class="w-9 h-9 flex items-center justify-center bg-coral text-white rounded font-medium cursor-pointer">1</a>
+      <a href="#" class="w-9 h-9 flex items-center justify-center bg-dark-card border border-dark-border text-gray-400 rounded font-medium hover:border-coral/50 hover:text-white transition-colors cursor-pointer">2</a>
+      <a href="#" class="w-9 h-9 flex items-center justify-center bg-dark-card border border-dark-border text-gray-400 rounded font-medium hover:border-coral/50 hover:text-white transition-colors cursor-pointer">3</a>
+      <span class="px-2 text-gray-600">...</span>
+      <a href="#" class="w-9 h-9 flex items-center justify-center bg-dark-card border border-dark-border text-gray-400 rounded font-medium hover:border-coral/50 hover:text-white transition-colors cursor-pointer">39</a>
+      <a href="#" class="w-9 h-9 flex items-center justify-center bg-dark-card border border-dark-border text-coral rounded font-bold hover:bg-coral hover:text-white transition-colors cursor-pointer">→</a>
+    </nav>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark-card border-t border-dark-border py-10 mt-10">
+    <div class="max-w-[1100px] mx-auto px-3">
+      <div class="flex flex-col md:flex-row justify-between gap-8">
+        <div>
+          <img src="https://sketchupfree.com/wp-content/uploads/sketchup-free.webp" alt="SketchUp Free" class="w-[180px] brightness-0 invert mb-4">
+          <p class="text-gray-500 max-w-sm">Premium 3D assets for creative professionals.</p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-gray-500">
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">About Us</a>
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">Privacy Policy</a>
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">Terms of Service</a>
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">Payment Policies</a>
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">Refund Policies</a>
+        </div>
+      </div>
+      <div class="border-t border-dark-border mt-8 pt-6 text-center text-gray-600 text-sm">
+        &copy; 2024 SketchUp Free. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

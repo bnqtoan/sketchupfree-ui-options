@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SketchUp Free - Option 5: Student Friendly</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coral: '#F04E52',
+            'coral-light': '#FF7A7E',
+            navy: '#0A4D8C',
+            'navy-light': '#3B7BBF',
+          },
+          fontFamily: { sans: ['Nunito', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <style>
+    .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    @media (max-width: 991px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 478px) { .card-grid { grid-template-columns: 1fr; } }
+    .wiggle:hover { animation: wiggle 0.3s ease-in-out; }
+    @keyframes wiggle { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-2deg); } 75% { transform: rotate(2deg); } }
+  </style>
+</head>
+<body class="bg-gradient-to-b from-sky-50 to-white font-sans text-gray-800">
+  <!-- Audience: Architecture Students, Beginners, Hobbyists -->
+  <!-- Style: Friendly, approachable, colorful, encouraging -->
+
+  <!-- Header -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-[1100px] mx-auto px-3 py-4 flex items-center justify-between">
+      <a href="#">
+        <img src="https://sketchupfree.com/wp-content/uploads/sketchup-free.webp" alt="SketchUp Free" class="w-[250px]">
+      </a>
+      <div class="flex items-center gap-6">
+        <nav class="hidden md:flex items-center gap-5">
+          <a href="#" class="bg-coral text-white px-4 py-2 rounded-full font-bold hover:bg-coral-light transition-colors cursor-pointer text-sm">Login / Register</a>
+          <a href="#" class="text-gray-600 font-semibold hover:text-coral transition-colors cursor-pointer">About Us</a>
+          <a href="#" class="text-gray-600 font-semibold hover:text-coral transition-colors cursor-pointer">SketchUp Online</a>
+          <a href="#" class="text-gray-600 font-semibold hover:text-coral transition-colors cursor-pointer">SketchUp Scenes</a>
+        </nav>
+        <button class="p-2 text-gray-400 hover:text-coral transition-colors cursor-pointer" aria-label="Search">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-[1100px] mx-auto px-3 py-8">
+    <div class="card-grid">
+      <!-- Card -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer wiggle border-2 border-transparent hover:border-coral/20">
+        <div class="aspect-[4/3] relative">
+          <img src="https://sketchupfree.com/wp-content/uploads/2025/09/Living-Room-Modern-–-40-sets-SketchUp-model-modern-style-enscape-full-setting-vol-2-B-01.jpg.webp" alt="Living Room Modern" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 bg-coral text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">FREE</div>
+          <div class="absolute bottom-3 right-3 bg-white/90 text-gray-600 text-xs font-bold px-2 py-1 rounded-full">40 sets</div>
+        </div>
+        <div class="p-5">
+          <a href="#" class="text-gray-800 font-bold hover:text-coral transition-colors line-clamp-2">Living Room Modern – 40 Sets SketchUp Model Modern Style</a>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer wiggle border-2 border-transparent hover:border-navy/20">
+        <div class="aspect-[4/3] relative">
+          <img src="https://sketchupfree.com/wp-content/uploads/2025/09/Bedroom-Modern-–-40-Sets-SketchUp-Model-Modern-Style-Enscape-Full-Setting-Vol-2-01.jpg.webp" alt="Bedroom Modern" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 bg-navy text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">HOT</div>
+          <div class="absolute bottom-3 right-3 bg-white/90 text-gray-600 text-xs font-bold px-2 py-1 rounded-full">40 sets</div>
+        </div>
+        <div class="p-5">
+          <a href="#" class="text-gray-800 font-bold hover:text-coral transition-colors line-clamp-2">Bedroom Modern – 40 Sets SketchUp Model</a>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer wiggle border-2 border-transparent hover:border-coral/20">
+        <div class="aspect-[4/3] relative">
+          <img src="https://sketchupfree.com/wp-content/uploads/2025/08/Exterior-Modern-Enscape-Free-Download-Sketchup-Models-ID-213000722-Henry-Tran.jpg.webp" alt="Exterior Modern" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 bg-amber-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">NEW</div>
+          <div class="absolute bottom-3 right-3 bg-white/90 text-gray-600 text-xs font-bold px-2 py-1 rounded-full">1 set</div>
+        </div>
+        <div class="p-5">
+          <a href="#" class="text-gray-800 font-bold hover:text-coral transition-colors line-clamp-2">Exterior Modern Enscape Free Download</a>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer wiggle border-2 border-transparent hover:border-navy/20">
+        <div class="aspect-[4/3] relative">
+          <img src="https://sketchupfree.com/wp-content/uploads/2025/08/Modern-Exterior-Download-Sketchup-Models-ID-213000721-Ho-Huy-3.jpg.webp" alt="Modern Exterior" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 bg-coral text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">FREE</div>
+          <div class="absolute bottom-3 right-3 bg-white/90 text-gray-600 text-xs font-bold px-2 py-1 rounded-full">1 set</div>
+        </div>
+        <div class="p-5">
+          <a href="#" class="text-gray-800 font-bold hover:text-coral transition-colors line-clamp-2">Modern Exterior Download SketchUp Models</a>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer wiggle border-2 border-transparent hover:border-coral/20">
+        <div class="aspect-[4/3] relative">
+          <img src="https://sketchupfree.com/wp-content/uploads/2025/08/Apartment-Modern-Vray-Sketchup-Model-Free-Download-ID-106000193-Phi-Bach-9.jpg.webp" alt="Apartment Modern" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 bg-coral text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">FREE</div>
+          <div class="absolute bottom-3 right-3 bg-white/90 text-gray-600 text-xs font-bold px-2 py-1 rounded-full">1 set</div>
+        </div>
+        <div class="p-5">
+          <a href="#" class="text-gray-800 font-bold hover:text-coral transition-colors line-clamp-2">Apartment Modern Vray SketchUp Model</a>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow cursor-pointer wiggle border-2 border-transparent hover:border-navy/20">
+        <div class="aspect-[4/3] relative">
+          <img src="https://sketchupfree.com/wp-content/uploads/2025/08/Modern-D5-Apartment-Free-Sketchup-Models-ID-106000192-Xuan-Truong-4.jpg.webp" alt="Modern D5 Apartment" class="w-full h-full object-cover">
+          <div class="absolute top-3 left-3 bg-coral text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">FREE</div>
+          <div class="absolute bottom-3 right-3 bg-white/90 text-gray-600 text-xs font-bold px-2 py-1 rounded-full">1 set</div>
+        </div>
+        <div class="p-5">
+          <a href="#" class="text-gray-800 font-bold hover:text-coral transition-colors line-clamp-2">Modern D5 Apartment Free SketchUp Models</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Pagination -->
+    <nav class="flex items-center justify-center gap-2 mt-10">
+      <a href="#" class="w-10 h-10 flex items-center justify-center bg-coral text-white rounded-full font-bold cursor-pointer shadow-md">1</a>
+      <a href="#" class="w-10 h-10 flex items-center justify-center bg-white text-gray-600 rounded-full font-bold hover:bg-coral hover:text-white transition-colors cursor-pointer shadow">2</a>
+      <a href="#" class="w-10 h-10 flex items-center justify-center bg-white text-gray-600 rounded-full font-bold hover:bg-coral hover:text-white transition-colors cursor-pointer shadow">3</a>
+      <span class="px-2 text-gray-400">...</span>
+      <a href="#" class="w-10 h-10 flex items-center justify-center bg-white text-gray-600 rounded-full font-bold hover:bg-coral hover:text-white transition-colors cursor-pointer shadow">39</a>
+      <a href="#" class="w-10 h-10 flex items-center justify-center bg-navy text-white rounded-full font-bold cursor-pointer shadow-md">→</a>
+    </nav>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-navy text-white py-10 mt-10">
+    <div class="max-w-[1100px] mx-auto px-3">
+      <div class="flex flex-col md:flex-row justify-between gap-8">
+        <div>
+          <img src="https://sketchupfree.com/wp-content/uploads/sketchup-free.webp" alt="SketchUp Free" class="w-[180px] brightness-0 invert mb-4">
+          <p class="text-white/70 max-w-sm">Start your 3D design journey with free models!</p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-white/70">
+          <a href="#" class="hover:text-coral-light transition-colors cursor-pointer">About Us</a>
+          <a href="#" class="hover:text-coral-light transition-colors cursor-pointer">Privacy Policy</a>
+          <a href="#" class="hover:text-coral-light transition-colors cursor-pointer">Terms of Service</a>
+          <a href="#" class="hover:text-coral-light transition-colors cursor-pointer">Payment Policies</a>
+          <a href="#" class="hover:text-coral-light transition-colors cursor-pointer">Refund Policies</a>
+        </div>
+      </div>
+      <div class="border-t border-white/20 mt-8 pt-6 text-center text-white/50">
+        &copy; 2024 SketchUp Free. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

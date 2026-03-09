@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SketchUp Free - Option 8: Asian Market</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coral: '#F04E52',
+            'coral-bright': '#FF5A5F',
+            navy: '#0A4D8C',
+            'lucky-red': '#E53935',
+            'lucky-gold': '#FFD700',
+          },
+          fontFamily: { sans: ['Noto Sans', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <style>
+    .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    @media (max-width: 991px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 478px) { .card-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-900">
+  <!-- Audience: Vietnamese, Chinese, Asian markets - familiar with Taobao/Shopee aesthetics -->
+  <!-- Style: Information-dense, badges, trust signals, value-focused -->
+
+  <!-- Header -->
+  <header class="bg-coral">
+    <div class="max-w-[1100px] mx-auto px-3 py-3 flex items-center justify-between">
+      <a href="#">
+        <img src="https://sketchupfree.com/wp-content/uploads/sketchup-free.webp" alt="SketchUp Free" class="w-[200px] brightness-0 invert">
+      </a>
+      <div class="flex items-center gap-4">
+        <nav class="hidden md:flex items-center gap-4 text-sm">
+          <a href="#" class="bg-white text-coral px-3 py-1.5 rounded font-semibold hover:bg-gray-100 transition-colors cursor-pointer">Đăng Nhập</a>
+          <a href="#" class="text-white/90 font-medium hover:text-white transition-colors cursor-pointer">About Us</a>
+          <a href="#" class="text-white/90 font-medium hover:text-white transition-colors cursor-pointer">SketchUp Online</a>
+          <a href="#" class="text-white/90 font-medium hover:text-white transition-colors cursor-pointer">Scenes</a>
+        </nav>
+        <button class="p-2 text-white/80 hover:text-white transition-colors cursor-pointer" aria-label="Search">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Trust Banner -->
+  <div class="bg-lucky-gold/10 border-y border-lucky-gold/30 py-2">
+    <div class="max-w-[1100px] mx-auto px-3 flex items-center justify-center gap-8 text-sm">
+      <span class="flex items-center gap-1.5 text-gray-700">
+        <svg class="w-4 h-4 text-green-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/></svg>
+        10,000+ Mô hình
+      </span>
+      <span class="flex items-center gap-1.5 text-gray-700">
+        <svg class="w-4 h-4 text-coral" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/></svg>
+        100% Miễn Phí
+      </span>
+      <span class="flex items-center gap-1.5 text-gray-700">
+        <svg class="w-4 h-4 text-navy" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"/></svg>
+        Cập nhật hàng ngày
+      </span>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="max-w-[1100px] mx-auto px-3 py-6">
+    <div class="card-grid">
+      <!-- Card -->
+      <article class="bg-white border border-gray-200 rounded overflow-hidden hover:shadow-lg transition-shadow cursor-pointer relative">
+        <div class="absolute top-0 left-0 z-10">
+          <div class="bg-coral text-white text-[10px] font-bold px-2 py-1">HOT</div>
+        </div>
+        <div class="absolute top-0 right-0 z-10">
+          <div class="bg-lucky-gold text-gray-900 text-[10px] font-bold px-2 py-1">FREE</div>
+        </div>
+        <div class="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50"></div>
+        <div class="p-3 border-t border-gray-100">
+          <a href="#" class="text-gray-800 font-medium hover:text-coral transition-colors line-clamp-2 text-sm">Living Room Modern – 40 Sets SketchUp Model Modern Style</a>
+          <div class="mt-2 flex items-center justify-between">
+            <span class="text-coral font-bold">Miễn phí</span>
+            <span class="text-xs text-gray-400">40 models</span>
+          </div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white border border-gray-200 rounded overflow-hidden hover:shadow-lg transition-shadow cursor-pointer relative">
+        <div class="absolute top-0 left-0 z-10">
+          <div class="bg-navy text-white text-[10px] font-bold px-2 py-1">TOP</div>
+        </div>
+        <div class="absolute top-0 right-0 z-10">
+          <div class="bg-lucky-gold text-gray-900 text-[10px] font-bold px-2 py-1">FREE</div>
+        </div>
+        <div class="aspect-[4/3] bg-gradient-to-br from-gray-50 to-gray-100"></div>
+        <div class="p-3 border-t border-gray-100">
+          <a href="#" class="text-gray-800 font-medium hover:text-coral transition-colors line-clamp-2 text-sm">Kitchen Interior Design Collection</a>
+          <div class="mt-2 flex items-center justify-between">
+            <span class="text-coral font-bold">Miễn phí</span>
+            <span class="text-xs text-gray-400">25 models</span>
+          </div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white border border-gray-200 rounded overflow-hidden hover:shadow-lg transition-shadow cursor-pointer relative">
+        <div class="absolute top-0 left-0 z-10">
+          <div class="bg-green-500 text-white text-[10px] font-bold px-2 py-1">MỚI</div>
+        </div>
+        <div class="absolute top-0 right-0 z-10">
+          <div class="bg-lucky-gold text-gray-900 text-[10px] font-bold px-2 py-1">FREE</div>
+        </div>
+        <div class="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50"></div>
+        <div class="p-3 border-t border-gray-100">
+          <a href="#" class="text-gray-800 font-medium hover:text-coral transition-colors line-clamp-2 text-sm">Bedroom Scandinavian Style Models</a>
+          <div class="mt-2 flex items-center justify-between">
+            <span class="text-coral font-bold">Miễn phí</span>
+            <span class="text-xs text-gray-400">18 models</span>
+          </div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white border border-gray-200 rounded overflow-hidden hover:shadow-lg transition-shadow cursor-pointer relative">
+        <div class="absolute top-0 right-0 z-10">
+          <div class="bg-lucky-gold text-gray-900 text-[10px] font-bold px-2 py-1">FREE</div>
+        </div>
+        <div class="aspect-[4/3] bg-gradient-to-br from-gray-50 to-gray-100"></div>
+        <div class="p-3 border-t border-gray-100">
+          <a href="#" class="text-gray-800 font-medium hover:text-coral transition-colors line-clamp-2 text-sm">Office Workspace Modern Design</a>
+          <div class="mt-2 flex items-center justify-between">
+            <span class="text-coral font-bold">Miễn phí</span>
+            <span class="text-xs text-gray-400">32 models</span>
+          </div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white border border-gray-200 rounded overflow-hidden hover:shadow-lg transition-shadow cursor-pointer relative">
+        <div class="absolute top-0 right-0 z-10">
+          <div class="bg-lucky-gold text-gray-900 text-[10px] font-bold px-2 py-1">FREE</div>
+        </div>
+        <div class="aspect-[4/3] bg-gradient-to-br from-gray-100 to-gray-50"></div>
+        <div class="p-3 border-t border-gray-100">
+          <a href="#" class="text-gray-800 font-medium hover:text-coral transition-colors line-clamp-2 text-sm">Villa Exterior Architecture Set</a>
+          <div class="mt-2 flex items-center justify-between">
+            <span class="text-coral font-bold">Miễn phí</span>
+            <span class="text-xs text-gray-400">15 models</span>
+          </div>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white border border-gray-200 rounded overflow-hidden hover:shadow-lg transition-shadow cursor-pointer relative">
+        <div class="absolute top-0 right-0 z-10">
+          <div class="bg-lucky-gold text-gray-900 text-[10px] font-bold px-2 py-1">FREE</div>
+        </div>
+        <div class="aspect-[4/3] bg-gradient-to-br from-gray-50 to-gray-100"></div>
+        <div class="p-3 border-t border-gray-100">
+          <a href="#" class="text-gray-800 font-medium hover:text-coral transition-colors line-clamp-2 text-sm">Industrial Loft Interior Collection</a>
+          <div class="mt-2 flex items-center justify-between">
+            <span class="text-coral font-bold">Miễn phí</span>
+            <span class="text-xs text-gray-400">22 models</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Pagination -->
+    <nav class="flex items-center justify-center gap-1 mt-8">
+      <a href="#" class="px-3 py-1.5 bg-coral text-white rounded text-sm font-semibold cursor-pointer">1</a>
+      <a href="#" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-600 rounded text-sm hover:border-coral hover:text-coral transition-colors cursor-pointer">2</a>
+      <a href="#" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-600 rounded text-sm hover:border-coral hover:text-coral transition-colors cursor-pointer">3</a>
+      <span class="px-2 text-gray-400">...</span>
+      <a href="#" class="px-3 py-1.5 bg-white border border-gray-300 text-gray-600 rounded text-sm hover:border-coral hover:text-coral transition-colors cursor-pointer">39</a>
+      <a href="#" class="px-3 py-1.5 bg-coral text-white rounded text-sm font-bold cursor-pointer">Tiếp →</a>
+    </nav>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8 mt-8">
+    <div class="max-w-[1100px] mx-auto px-3">
+      <div class="flex flex-col md:flex-row justify-between gap-6">
+        <div>
+          <img src="https://sketchupfree.com/wp-content/uploads/sketchup-free.webp" alt="SketchUp Free" class="w-[160px] brightness-0 invert mb-3">
+          <p class="text-gray-400 text-sm">Kho mô hình 3D SketchUp miễn phí lớn nhất.</p>
+        </div>
+        <div class="flex flex-wrap gap-4 text-gray-400 text-sm">
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">About Us</a>
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">Privacy Policy</a>
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">Terms of Service</a>
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">Payment Policies</a>
+          <a href="#" class="hover:text-coral transition-colors cursor-pointer">Refund Policies</a>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-6 pt-4 text-center text-gray-500 text-sm">
+        &copy; 2024 SketchUp Free. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SketchUp Free - Option 7: Premium Luxury</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            coral: '#F04E52',
+            navy: '#0A4D8C',
+            gold: '#C9A962',
+            'gold-dark': '#A8893F',
+            cream: '#FAF8F5',
+          },
+          fontFamily: {
+            serif: ['Cormorant Garamond', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    .card-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+    @media (max-width: 991px) { .card-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 478px) { .card-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body class="bg-cream font-sans text-gray-800">
+  <!-- Audience: High-end Interior Designers, Luxury Real Estate, Premium Clients -->
+  <!-- Style: Elegant, refined, serif typography, gold accents -->
+
+  <!-- Header -->
+  <header class="bg-white border-b border-stone-200">
+    <div class="max-w-[1100px] mx-auto px-3 py-5 flex items-center justify-between">
+      <a href="#">
+        <img src="https://sketchupfree.com/wp-content/uploads/sketchup-free.webp" alt="SketchUp Free" class="w-[250px]">
+      </a>
+      <div class="flex items-center gap-8">
+        <nav class="hidden md:flex items-center gap-8 font-serif">
+          <a href="#" class="text-gold font-semibold hover:text-gold-dark transition-colors cursor-pointer text-lg">Login / Register</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900 transition-colors cursor-pointer text-lg">About Us</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900 transition-colors cursor-pointer text-lg">SketchUp Online</a>
+          <a href="#" class="text-gray-600 hover:text-gray-900 transition-colors cursor-pointer text-lg">Scenes</a>
+        </nav>
+        <button class="p-2 text-gold hover:text-gold-dark transition-colors cursor-pointer" aria-label="Search">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-[1100px] mx-auto px-3 py-10">
+    <div class="card-grid">
+      <!-- Card -->
+      <article class="bg-white overflow-hidden cursor-pointer group">
+        <div class="aspect-[4/3] bg-gradient-to-br from-stone-100 to-stone-50 relative overflow-hidden">
+          <div class="absolute inset-0 border border-gold/20"></div>
+          <div class="absolute top-4 left-4 text-gold text-xs font-sans uppercase tracking-widest">Exclusive</div>
+        </div>
+        <div class="p-5 border-l border-r border-b border-stone-200 group-hover:border-gold/40 transition-colors">
+          <a href="#" class="font-serif text-xl text-gray-800 hover:text-gold transition-colors line-clamp-2">Living Room Modern – 40 Sets</a>
+          <p class="mt-2 text-sm text-gray-400 font-sans">40 Premium Models</p>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white overflow-hidden cursor-pointer group">
+        <div class="aspect-[4/3] bg-gradient-to-br from-stone-50 to-stone-100 relative overflow-hidden">
+          <div class="absolute inset-0 border border-gold/20"></div>
+        </div>
+        <div class="p-5 border-l border-r border-b border-stone-200 group-hover:border-gold/40 transition-colors">
+          <a href="#" class="font-serif text-xl text-gray-800 hover:text-gold transition-colors line-clamp-2">Kitchen Interior Design Collection</a>
+          <p class="mt-2 text-sm text-gray-400 font-sans">25 Premium Models</p>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white overflow-hidden cursor-pointer group">
+        <div class="aspect-[4/3] bg-gradient-to-br from-stone-100 to-stone-50 relative overflow-hidden">
+          <div class="absolute inset-0 border border-gold/20"></div>
+          <div class="absolute top-4 left-4 text-coral text-xs font-sans uppercase tracking-widest">New Arrival</div>
+        </div>
+        <div class="p-5 border-l border-r border-b border-stone-200 group-hover:border-gold/40 transition-colors">
+          <a href="#" class="font-serif text-xl text-gray-800 hover:text-gold transition-colors line-clamp-2">Bedroom Scandinavian Style</a>
+          <p class="mt-2 text-sm text-gray-400 font-sans">18 Premium Models</p>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white overflow-hidden cursor-pointer group">
+        <div class="aspect-[4/3] bg-gradient-to-br from-stone-50 to-stone-100 relative overflow-hidden">
+          <div class="absolute inset-0 border border-gold/20"></div>
+        </div>
+        <div class="p-5 border-l border-r border-b border-stone-200 group-hover:border-gold/40 transition-colors">
+          <a href="#" class="font-serif text-xl text-gray-800 hover:text-gold transition-colors line-clamp-2">Office Workspace Modern Design</a>
+          <p class="mt-2 text-sm text-gray-400 font-sans">32 Premium Models</p>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white overflow-hidden cursor-pointer group">
+        <div class="aspect-[4/3] bg-gradient-to-br from-stone-100 to-stone-50 relative overflow-hidden">
+          <div class="absolute inset-0 border border-gold/20"></div>
+        </div>
+        <div class="p-5 border-l border-r border-b border-stone-200 group-hover:border-gold/40 transition-colors">
+          <a href="#" class="font-serif text-xl text-gray-800 hover:text-gold transition-colors line-clamp-2">Villa Exterior Architecture Set</a>
+          <p class="mt-2 text-sm text-gray-400 font-sans">15 Premium Models</p>
+        </div>
+      </article>
+      <!-- Card -->
+      <article class="bg-white overflow-hidden cursor-pointer group">
+        <div class="aspect-[4/3] bg-gradient-to-br from-stone-50 to-stone-100 relative overflow-hidden">
+          <div class="absolute inset-0 border border-gold/20"></div>
+        </div>
+        <div class="p-5 border-l border-r border-b border-stone-200 group-hover:border-gold/40 transition-colors">
+          <a href="#" class="font-serif text-xl text-gray-800 hover:text-gold transition-colors line-clamp-2">Industrial Loft Interior</a>
+          <p class="mt-2 text-sm text-gray-400 font-sans">22 Premium Models</p>
+        </div>
+      </article>
+    </div>
+
+    <!-- Pagination -->
+    <nav class="flex items-center justify-center gap-3 mt-12 font-serif text-lg">
+      <a href="#" class="w-10 h-10 flex items-center justify-center bg-gold text-white cursor-pointer">1</a>
+      <a href="#" class="w-10 h-10 flex items-center justify-center text-gray-400 hover:text-gold transition-colors cursor-pointer">2</a>
+      <a href="#" class="w-10 h-10 flex items-center justify-center text-gray-400 hover:text-gold transition-colors cursor-pointer">3</a>
+      <span class="px-2 text-gray-300">—</span>
+      <a href="#" class="w-10 h-10 flex items-center justify-center text-gray-400 hover:text-gold transition-colors cursor-pointer">39</a>
+      <a href="#" class="w-10 h-10 flex items-center justify-center text-gold hover:text-gold-dark transition-colors cursor-pointer">→</a>
+    </nav>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-12 mt-10">
+    <div class="max-w-[1100px] mx-auto px-3">
+      <div class="flex flex-col md:flex-row justify-between gap-8">
+        <div>
+          <img src="https://sketchupfree.com/wp-content/uploads/sketchup-free.webp" alt="SketchUp Free" class="w-[180px] brightness-0 invert mb-4">
+          <p class="text-gray-400 max-w-sm font-serif text-lg">Curated 3D excellence for discerning designers.</p>
+        </div>
+        <div class="flex flex-wrap gap-8 text-gray-400 font-serif">
+          <a href="#" class="hover:text-gold transition-colors cursor-pointer">About Us</a>
+          <a href="#" class="hover:text-gold transition-colors cursor-pointer">Privacy Policy</a>
+          <a href="#" class="hover:text-gold transition-colors cursor-pointer">Terms of Service</a>
+          <a href="#" class="hover:text-gold transition-colors cursor-pointer">Payment Policies</a>
+          <a href="#" class="hover:text-gold transition-colors cursor-pointer">Refund Policies</a>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-10 pt-8 text-center text-gray-500 font-sans text-sm">
+        &copy; 2024 SketchUp Free. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
